@@ -1,0 +1,85 @@
+21
+1001
+ELECTRICITY
+WAPDA
+1000
+1002
+ELECTRICITY
+K-ELECTRIC
+5200
+1003
+GAS
+SSGC
+3150
+1004
+GAS
+SNGPL
+2900
+1005
+WATER
+WASA
+1200
+1006
+INTERNET
+PTCL
+2499
+1007
+INTERNET
+Stormfiber
+3000
+1008
+INTERNET
+NAYATEL
+3200
+1009
+mobile postpaid
+jazz
+1850
+1010
+Mobile Postpaid
+Zong
+1750
+1011
+Mobile Postpaid
+Telenor
+2000
+1012
+Mobile Postpaid
+Telenor
+1600
+1013
+TV Cable
+PTCL Smart TV
+1200
+1014
+TV Cable
+Cable Network
+900
+1015
+Education
+University Fee
+15000
+1016
+Education
+School Fee
+8500
+1017
+Insurance
+EFU Insurance
+6800
+1018
+Insurance
+Jubilee Insurance
+7200
+1019
+Subscription
+Netflix
+2200
+1020
+Subscription
+Spotify
+650
+1021
+Gas
+Sui
+300
